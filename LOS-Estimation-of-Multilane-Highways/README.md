@@ -2,7 +2,7 @@
 
 # 📊 LOS Estimation of Multilane Highways
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-2-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Level of Service (LOS) grades how well a highway is operating, from **A** (free flow) to **F** (breakdown). These programs follow the Highway Capacity Manual, 1994 method from the Transportation Research Board.
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | # | Program | What it does |
 |:-:|---|---|
@@ -20,8 +20,8 @@ Level of Service (LOS) grades how well a highway is operating, from **A** (free 
 ## ⚙️ Getting started
 
 ```bash
-git clone -b LOS-Estimation-of-Multilane-Highways --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/LOS-Estimation-of-Multilane-Highways
 pip install pandas
 python LOS_Estimation_Under_Ideal_Conditions_using_the_method_prescribed_by_Transportation_Research_Board_for_Multilane_Highways.py
 ```
@@ -42,7 +42,7 @@ Estimates the Level of Service of a multilane highway under ideal conditions, us
   - Python 3
   - `pandas`
   - Install the packages with `pip install pandas`
-- **Files in the same folder as the program** (included in this branch)
+- **Files in the same folder as the program** (included in this folder)
   - [`Table1.csv`](./Table1.csv)
   - [`Table2.csv`](./Table2.csv)
 - **Choice you will be asked to make:** Design speed: `50`, `60` or `70` (mi/h); other values are not accepted
@@ -78,7 +78,7 @@ Estimates the Level of Service of a multilane highway under non ideal conditions
   - Python 3
   - `pandas`
   - Install the packages with `pip install pandas`
-- **Files in the same folder as the program** (included in this branch)
+- **Files in the same folder as the program** (included in this folder)
   - [`Table1.csv`](./Table1.csv)
   - [`Table2.csv`](./Table2.csv)
   - [`Table_5_3_Correction_Factors.csv`](./Table_5_3_Correction_Factors.csv)

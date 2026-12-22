@@ -2,7 +2,7 @@
 
 # 🔀 Trip Distribution
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-1-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Trip distribution is the step of travel demand forecasting that decides **where** trips go: given how many trips each zone produces and attracts, it estimates how many travel between each pair of zones.
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | Program | What it does |
 |---|---|
@@ -19,8 +19,8 @@ Trip distribution is the step of travel demand forecasting that decides **where*
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Trip-Distribution --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Trip-Distribution
 pip install pandas numpy openpyxl
 python Gravity_Model.py
 ```

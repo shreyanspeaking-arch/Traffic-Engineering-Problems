@@ -2,7 +2,7 @@
 
 # 🚧 Cordon Count Study
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-1-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 A cordon count draws an imaginary boundary around an area, such as a city centre, and counts every vehicle crossing it in and out. Comparing the two over time shows how many vehicles are inside the area at any moment, which is called the accumulation.
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | Program | What it does |
 |---|---|
@@ -19,8 +19,8 @@ A cordon count draws an imaginary boundary around an area, such as a city centre
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Cordon-Count-Study --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Cordon-Count-Study
 pip install pandas numpy matplotlib openpyxl
 python Accumulation_Computations_for_an_Illustrative_Cordon_Study.py
 ```

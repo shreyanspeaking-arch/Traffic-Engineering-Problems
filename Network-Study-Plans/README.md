@@ -2,7 +2,7 @@
 
 # 🗺️ Network Study Plans
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-4-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Counting traffic at every point in a network all the time is impractical. A network study counts continuously at a few **control stations** and briefly at many **coverage stations**, then uses the control data to expand the short counts into full estimates.
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | # | Program | What it does |
 |:-:|---|---|
@@ -22,8 +22,8 @@ Counting traffic at every point in a network all the time is impractical. A netw
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Network-Study-Plans --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Network-Study-Plans
 pip install pandas numpy openpyxl
 python One_Day_Network_Study_Plan.py
 ```

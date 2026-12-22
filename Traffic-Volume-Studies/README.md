@@ -2,7 +2,7 @@
 
 # 📈 Traffic Volume Studies
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-1-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Volume studies count how many vehicles use a road, and summarise the counts into standard measures such as Average Daily Traffic (ADT) and Average Annual Daily Traffic (AADT).
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | Program | What it does |
 |---|---|
@@ -19,8 +19,8 @@ Volume studies count how many vehicles use a road, and summarise the counts into
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Traffic-Volume-Studies --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Traffic-Volume-Studies
 pip install pandas numpy matplotlib openpyxl
 python Illustration_of_Daily_Volume_Parameters.py
 ```

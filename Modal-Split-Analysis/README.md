@@ -2,7 +2,7 @@
 
 # 🚌 Modal Split Analysis
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-3-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Modal split estimates how travellers divide themselves between competing modes, such as car, bus and rail. These programs use the multinomial logit model, where each mode's share depends on its utility (built from cost and travel time).
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | # | Program | What it does |
 |:-:|---|---|
@@ -21,8 +21,8 @@ Modal split estimates how travellers divide themselves between competing modes, 
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Modal-Split-Analysis --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Modal-Split-Analysis
 pip install numpy sympy
 python Use_of_Multinomial_Logit_Model_for_the_Estimation_of_Modal_Split.py
 ```

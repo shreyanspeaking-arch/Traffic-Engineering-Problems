@@ -2,7 +2,7 @@
 
 # ⏳ Queuing Analysis
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-5-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Queues form wherever vehicles arrive faster than they can be served: at toll plazas, signals and bottlenecks. Models are named in Kendall's notation, **arrivals / service / number of servers**, where **D** means deterministic (fixed) and **M** means random (Poisson arrivals or exponential service).
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | # | Program | What it does |
 |:-:|---|---|
@@ -23,8 +23,8 @@ Queues form wherever vehicles arrive faster than they can be served: at toll pla
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Queuing-Analysis --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Queuing-Analysis
 pip install pandas numpy sympy matplotlib openpyxl
 python D_D_1_Queuing_Model.py
 ```

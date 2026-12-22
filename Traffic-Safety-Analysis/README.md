@@ -2,7 +2,7 @@
 
 # 🦺 Traffic Safety Analysis
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-2-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Programs for predicting crashes and checking that drivers have enough distance to stop safely.
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | # | Program | What it does |
 |:-:|---|---|
@@ -20,8 +20,8 @@ Programs for predicting crashes and checking that drivers have enough distance t
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Traffic-Safety-Analysis --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Traffic-Safety-Analysis
 pip install pandas numpy sympy matplotlib openpyxl
 python Traffic_Safety_Analysis_at_a_4_signal_intersection.py
 ```
@@ -43,7 +43,7 @@ Predicts the annual number of crashes at a four leg signalized intersection, usi
   - `pandas`
   - `sympy`
   - Install the packages with `pip install pandas sympy`
-- **Files in the same folder as the program** (included in this branch)
+- **Files in the same folder as the program** (included in this folder)
   - [`Table_12_10_CMF_Left_Turn_Phasing.csv`](./Table_12_10_CMF_Left_Turn_Phasing.csv)
   - [`Table_12_11_Formatted.csv`](./Table_12_11_Formatted.csv)
   - [`Table_12_4_Calibration_Coefficients.csv`](./Table_12_4_Calibration_Coefficients.csv)

@@ -2,7 +2,7 @@
 
 # 🚗 Traffic Flow Parameters
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-4-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 The three basic descriptors of a traffic stream are **flow** (vehicles per hour), **density** (vehicles per km) and **speed**, linked by *q = k × v*. These programs calibrate how volume varies through the year, and model the speed density relationship to find a road's capacity.
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | # | Program | What it does |
 |:-:|---|---|
@@ -22,8 +22,8 @@ The three basic descriptors of a traffic stream are **flow** (vehicles per hour)
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Traffic-Flow-Parameters --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Traffic-Flow-Parameters
 pip install pandas numpy sympy matplotlib openpyxl
 python Calibration_and_graph_of_Daily_and_Monthly_Variation_Factors.py
 ```

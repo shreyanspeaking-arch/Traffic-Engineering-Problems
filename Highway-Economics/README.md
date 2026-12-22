@@ -2,7 +2,7 @@
 
 # 💰 Highway Economics
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-1-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Is a highway project worth building? These programs weigh the money a project costs against the savings it brings road users, discounted to today's value.
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | Program | What it does |
 |---|---|
@@ -19,8 +19,8 @@ Is a highway project worth building? These programs weigh the money a project co
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Highway-Economics --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Highway-Economics
 pip install pandas numpy sympy openpyxl
 python Economic_Appraisal_of_Highway_Project_using_Cost_Benefit_Analysis.py
 ```
@@ -66,7 +66,7 @@ Performs an economic appraisal of a highway project using cost benefit analysis,
 
 | Input | Output |
 |---|---|
-| Manual input (see the commit history of output1.xlsx in [Original-Branch-Disorganized](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems/tree/Original-Branch-Disorganized)) | [`output1.xlsx`](./output1.xlsx) |
+| Manual input (see the commit history of output1.xlsx) | [`output1.xlsx`](./output1.xlsx) |
 
 <!-- preview:start -->
 **📋 First five rows**

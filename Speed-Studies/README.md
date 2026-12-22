@@ -2,7 +2,7 @@
 
 # 🏎️ Speed Studies
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-2-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Speed studies measure how fast vehicles actually travel on a road. They are used to set speed limits, check designs and judge safety.
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | # | Program | What it does |
 |:-:|---|---|
@@ -20,8 +20,8 @@ Speed studies measure how fast vehicles actually travel on a road. They are used
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Speed-Studies --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Speed-Studies
 pip install pandas numpy scipy matplotlib openpyxl
 python Spot_Speed_Data_Collection_and_Analysis.py
 ```

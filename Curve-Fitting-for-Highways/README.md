@@ -2,7 +2,7 @@
 
 # 🛣️ Curve Fitting for Highways
 
-**A branch of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
+**A folder of [Traffic Engineering Problems](https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems), a collection of Python programs for traffic and transportation engineering.**
 
 ![Python](https://img.shields.io/badge/Python-3-3776AB?logo=python&logoColor=white) ![Programs](https://img.shields.io/badge/programs-2-2ea44f) ![Interactive](https://img.shields.io/badge/run%20in-terminal-lightgrey)
 
@@ -10,7 +10,7 @@
 
 Geometric design of highway curves: parabolic vertical curves that join two grades smoothly, and superelevation (banking) that keeps vehicles safely on horizontal curves.
 
-## 📂 Programs in this branch
+## 📂 Programs in this folder
 
 | # | Program | What it does |
 |:-:|---|---|
@@ -20,8 +20,8 @@ Geometric design of highway curves: parabolic vertical curves that join two grad
 ## ⚙️ Getting started
 
 ```bash
-git clone -b Curve-Fitting-for-Highways --single-branch https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
-cd Traffic-Engineering-Problems
+git clone https://github.com/shreyanspeaking-arch/Traffic-Engineering-Problems.git
+cd Traffic-Engineering-Problems/Curve-Fitting-for-Highways
 # no extra packages needed, only the Python standard library
 python Parabolic_Curves_Computation_For_Vertical_Alignment_on_Highways.py
 ```
