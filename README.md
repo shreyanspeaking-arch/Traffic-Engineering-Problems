@@ -108,10 +108,16 @@ pip install pandas numpy sympy matplotlib openpyxl
 python M_M_1_Queuing_Model.py
 ```
 
-Every program is interactive: it asks for its inputs one at a time in the terminal.
+To install the packages for every program at once, run `pip install -r requirements.txt` from the main folder instead.
+
+Every program is interactive: it asks for its inputs one at a time in the terminal. Run each program from inside its own folder, because some of them read data tables stored next to them.
 
 ## 📝 About the sample data
 
 - Most or all of the sample input `.csv` files are **AI generated**. Some contain random but realistic data for testing a program; others were created from photos of printed tables in sample problems from textbooks.
 - Several tables are standards from sources such as the Transportation Research Board (TRB) and AASHTO, for example the crash analysis factors used in the Traffic Safety Analysis folder.
 - Sample outputs are mostly `.xlsx` files named `output<no>.xlsx`; graphs made with `matplotlib` are saved as `.png`. The commit message of each output file says which program and input created it.
+
+## 📄 License
+
+Released under the [MIT License](./LICENSE).

@@ -75,7 +75,7 @@ Predicts the annual number of crashes at a four leg signalized intersection, usi
 > [!NOTE]
 > **Assumptions and limitations**
 > - The intersection is assumed to be lit: the lighting crash modification factor (1 − 0.38 × 0.235 ≈ 0.91) is always applied, so for an unlit intersection the prediction is about 9% too low.
-> - The red light camera crash modification factor is applied whenever right angle and rear end crash data are entered. Enter `<No>` at that prompt unless the intersection has a red light camera.
+> - The red light camera crash modification factor is applied whenever right angle and rear end crash data are entered. Enter `No` at that prompt unless the intersection has a red light camera.
 > - When crash counts are entered, the right angle and rear end proportions are taken relative to the sum of those two crash types, whereas the HSM uses all multi-vehicle crashes.
 > - The Empirical Bayes adjustment with observed crash history is not included, so the result is the predicted crash frequency, not the expected crash frequency.
 > - The safety performance functions were developed from crash data in the United States. For intersections elsewhere, such as in India, a locally calibrated factor should be used instead of 1.
